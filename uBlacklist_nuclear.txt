@@ -3,6 +3,7 @@ name: uSloplist Nuclear
 homepage: https://github.com/Wakelock/uSloplist
 ---
 # Priority list
+@1*://*.based.cooking/* # Prohibits AI
 @1*://*.cara.app/* # Prohibits AI
 @1*://*.flathub.org/* # Moderates AI
 @1/lemmy\.world\/c\/digitalart/ # Prohibits AI
@@ -19,6 +20,7 @@ homepage: https://github.com/Wakelock/uSloplist
 @*://*.bbc.com/*
 @*://*.cnn.com/*
 @*://*.dailymail.com/*
+@*://*.europa.eu/*
 @*://*.fiverr.com/*
 @*://*.fosslinux.com/*
 @*://*.foxnews.com/*
@@ -35,5 +37,13 @@ host *= "gpt"
 host =~ /((explore|www).microsoft.com)/ & (title *= "AI"|title *= "Copilot")
 title *= "google"i & title *= "lyria"i & !title =~ /(democrat|news|republician)/i
 
+# GitHub
+/github\.com\/topics\/(generative-ai|agents|artificial-intelligence|machine-learning|neural-network|deep-learning|claude-ai)/
+*://*.github.blog/*
+
 # Google
+*://*.aistudio.google.com/*
+*://*.gemini.google/*
+*://*.deepmind.google/*
+*://*.ai.google.dev/*
 /youtube\.com\/shorts/
