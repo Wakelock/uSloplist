@@ -61,7 +61,7 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 > - Host a lot of AI slop, especially from companies who invest in AI (e.g., Adobe, Pinterest, etc).
 > - - Credible or popular websites are whitelisted, but specific parts of them could be filtered if they contain too much slop and little to no educational value.
 > - Stream stolen music altered by AI beyond comprehension, especially without being classified as such.
-> - Publish [likely-AI](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) articles that were written by a fake writer. Politics are excluded, unless the article is almost if not completely AI-generated; lacks citations, or contains affiliate link spam.
+> - Publish [likely-AI](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) articles that were written by a fake writer. Politics are excluded, unless the article is confirmed to be AI-generated; lacks citations, or contains affiliate link spam.
 > - Make tutorials on AI and [SEO](https://en.wikipedia.org/wiki/Search_engine_optimization) (which encourage [spam](https://en.wikipedia.org/wiki/Spamdexing) to be prioritized over straight-to-the-point articles).
 > - Overpraise and shill AI without ever criticizing it, and encourage over-relying on it.
 
