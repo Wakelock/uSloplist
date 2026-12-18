@@ -2616,7 +2616,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.ufovpn.io/*
 *://*.wizbrand.com/*
 *://*.flash-jet.com/*
-*://*.youtube.com/*
 *://*.billboard.com/*
 *://*.side-line.com/*
 *://*.musicmaker.im/*
