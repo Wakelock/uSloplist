@@ -1,1 +1,6 @@
-You are welcome to fork the repository to preserve or continue it. Starring it might motivate us to keep working on it. If you wish to submit a pull request, you must provide sources and ensure that none of your commits' and fork's names and descriptions were written by AI. Automated pulls are discouraged, especially if not requested, or their generation code is closed-source or completely AI-generated, regardless of its quality.
+# Contribution guidelines
+
+If you wish to submit a pull request, you must:
+- provide external source(s) to prove that the undesired website is AI-generated or search engine optimized (if necessary)
+- ensure that none of your commits' and fork's descriptions were written by AI
+- not suggest blacklisting illegal websites (because the filters could ironically be used to find them), but also don't request removing them from the blacklist if they were already blacklisted
