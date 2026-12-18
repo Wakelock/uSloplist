@@ -24,10 +24,14 @@ homepage: https://github.com/Wakelock/uSloplist
 @*://*.fiverr.com/*
 @*://*.fosslinux.com/*
 @*://*.foxnews.com/*
+@*://*.government.ru/*
 @*://*.imgflip.com/*
+@*://*.india.gov.in/*
 @*://*.merriam-webster.com/*
+@*://*.mvr.bg/*
 @*://*.openstreetmap.org/*
 @*://*.playstation.com/*
+@*://*.usa.gov/*
 @*://*.wikipedia.org/*
 
 # Wildcards
