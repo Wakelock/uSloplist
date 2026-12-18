@@ -6,15 +6,17 @@ homepage: https://github.com/Wakelock/uSloplist
 @1*://*.based.cooking/* # Prohibits AI
 @1*://*.cara.app/* # Prohibits AI
 @1*://*.flathub.org/* # Moderates AI
-@1/lemmy\.world\/c\/digitalart/ # Prohibits AI
 @1*://*.magma.com/* # Moderates AI
 @1*://*.newgrounds.com/art/* # Moderates AI
 @1*://*.reddit.com/r/Art/* # Prohibits AI
 @1*://*.sheezy.art/* # Prohibits AI
+@1/commons\.wikimedia.org/ & !title =~ /ai.generated/i # Moderates AI
+@1/lemmy\.world\/c\/digitalart/ # Prohibits AI
 
 # Whitelist
 @*://*.abcnews.com/*
 @*://*.androidauthority.com/*
+@*://*.apkmirror.com/*
 @*://*.bandcamp.com/*
 @*://*.bbc.co.uk/*
 @*://*.bbc.com/*
@@ -2610,3 +2612,17 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.meaningfulspirits.com/*
 *://*.jesusanswers.org/*
 *://*.daysoftheyear.com/*
+*://*.intelligentnews.co.uk/*
+*://*.ufovpn.io/*
+*://*.wizbrand.com/*
+*://*.flash-jet.com/*
+*://*.youtube.com/*
+*://*.billboard.com/*
+*://*.side-line.com/*
+*://*.musicmaker.im/*
+*://*.imyfone.com/*
+*://*.vibesdrop.com/*
+*://*.nationalvideo.com.au/*
+*://*.aiwereld.nl/*
+*://*.thatpervert.com/*
+*://*.aimagazine.com/*
