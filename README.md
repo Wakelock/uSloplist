@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 
 1. Which websites does it block?
 > Sites which:
-> - Host a lot of AI slop, especially from companies who invest in AI (e.g., Adobe, Pinterest, etc).
+> - Host a lot of AI slop, especially from companies who invest in AI (e.g., Adobe).
 > - - Credible or popular websites are whitelisted, but specific parts of them could be filtered if they contain too much slop and little to no educational value.
 > - Stream stolen music altered by AI beyond comprehension, especially without being classified as such.
 > - Publish [likely-AI](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) articles that were written by a fake writer. Politics are excluded, unless the article is confirmed to be AI-generated ([Slopaganda](https://en.wikipedia.org/wiki/Slopaganda)); lacks any external citations whatsoever, or contains affiliate link spam.
@@ -87,11 +87,12 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 > If you believe that the said site has been unjustly blacklisted, feel free to [report an issue](https://github.com/Wakelock/uSloplist/issues/new). However wasting our time on obviously AI websites would result in a permanent block.
 
 ## See also
-- [AI warning for Steam](https://github.com/seeeeew/aiwarningforsteam)
+- [AI uBlock Origin Blacklist](https://github.com/alvi-se/ai-ublock-blacklist) - AI blacklist (i.e., similar to uSloplist)
+- [AI warning for Steam](https://github.com/seeeeew/aiwarningforsteam) - warning for AI software from Steam
 - [AIMania](https://github.com/Vxrpenter/AIMania)
 - [DuckDuckGo No AI](https://noai.duckduckgo.com/)
 - [HarmonyDagger](https://github.com/jaschadub/harmonydagger)
 - [Miasma](https://github.com/austin-weeks/miasma)
-- [Universal Android Debloater Next Generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/)
+- [Universal Android Debloater Next Generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/) - delete slopware from Android devices
 [^1]: https://store.steampowered.com/curator/45255963/
 [^2]: https://store.steampowered.com/curator/45505925-AI-Check-2/
