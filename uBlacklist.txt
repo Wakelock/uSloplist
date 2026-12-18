@@ -24,10 +24,14 @@ homepage: https://github.com/Wakelock/uSloplist
 @*://*.fiverr.com/*
 @*://*.fosslinux.com/*
 @*://*.foxnews.com/*
+@*://*.government.ru/*
 @*://*.imgflip.com/*
+@*://*.india.gov.in/*
 @*://*.merriam-webster.com/*
+@*://*.mvr.bg/*
 @*://*.openstreetmap.org/*
 @*://*.playstation.com/*
+@*://*.usa.gov/*
 @*://*.wikipedia.org/*
 
 # Wildcards
@@ -78,7 +82,7 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.grokipedia.com/*
 
 # Partial block
-!$category = "web" & host =~ /(brcc.church|worldeventsandthebible.com|www.actualno.com|blogs.nvidia.com|temu.com|medium.com|tiktok.com|douyin.com|technews.bg|www.itnews.com.au|yahoo.com|dariknews.bg|news.bg|3e-news.net|antaranews.com|linkedin.com|theverge.com|etsy.com|tumblr.com)/
+!$category = "web" & host =~ /(brcc.church|worldeventsandthebible.com|www.actualno.com|blogs.nvidia.com|temu.com|medium.com|tiktok.com|douyin.com|technews.bg|www.itnews.com.au|yahoo.com|dariknews.bg|news.bg|3e-news.net|antaranews.com|linkedin.com|theverge.com|etsy.com|tumblr.com|prophecynewswatch.com)/
 
 # Websites
 *://*.booboone.com/*
@@ -158,7 +162,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.meowkats.com/*
 *://*.pngtree.com/*
 *://*.curacao-nature.com/*
-*://*.pinterest.com/*
 *://*.storage.googleapis.com/*
 *://*.dailydosedocumentary.com/*
 *://*.meowa.com/*
@@ -187,7 +190,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.seedance-2-pro.com/*
 *://*.searchenginejournal.com/*
 *://*.vctlo.com/*
-*://*.pinterest.com.mx/*
 *://*.edenai.co/*
 *://*.magai.co/*
 *://*.worksheetshq.com/*
@@ -224,7 +226,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.tendinggb.com/*
 *://*.writingcooperative.com/*
 *://*.art-classes.co.uk/*
-*://*.pinterest.co.uk/*
 *://*.artsology.com/*
 *://*.earlygame.com/*
 *://*.we-artonline.com/*
@@ -238,7 +239,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.xaydungso.vn/*
 *://*.mediatalky.com/*
 *://*.fortressofsolitude.co.za/*
-*://*.pinterest.es/*
 *://*.wallpaperbetter.com/*
 *://*.displate.com/*
 *://*.hdwallpapers.in/*
@@ -251,7 +251,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.wallpapersden.com/*
 *://*.letstalksport.co.uk/*
 *://*.startupaitools.com/*
-*://*.pinterest.ph/*
 *://*.telegraph.bg/*
 *://*.catpedia.net/*
 *://*.mediaai.art/*
@@ -453,7 +452,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.our-dogs.info/*
 *://*.vulplex.com/*
 *://*.desktophut.com/*
-*://*.pinterest.co.kr/*
 *://*.viewerspoint.com/*
 *://*.freefiremania.com.br/*
 *://*.cryptonomist.ch/*
@@ -1500,8 +1498,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.appbrain.com/*
 *://*.kit.com/*
 *://*.techi.com/*
-*://*.pinterest.cl/*
-*://*.pinterest.jp/*
 *://*.slangsphere.com/*
 *://*.wordhint.net/*
 *://*.aikitreviews.blogspot.com/*
@@ -1819,7 +1815,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.blink.new/*
 *://*.inbeereview.com/*
 *://*.grabghiblistudioai.com/*
-*://*.github.com/GhibliStudioAIpro/*
 *://*.verifiedimreviews.com/*
 *://*.otoslinks.com/*
 *://*.affiliateproductsreview.com/*
@@ -2580,7 +2575,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.growthflu.wixsite.com/*
 *://*.whowhatwear.com/*
 *://*.vendusio.com/*
-*://s3.amazonaws.com/*
 *://*.ghibliai.org/*
 *://*.ghibli-ai-generator.net/*
 *://*.ai-ghibli-style.org/*
@@ -2601,3 +2595,18 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.img2gen.com/*
 *://*.envato.com/*
 *://*.img-fx.com/*
+*://*.stockcake.com/*
+*://*.pond-security.com/*
+*://*.kinoux.com/*
+*://*.rkplay.com.br/*
+*://*.grammerreal.com/*
+*://*.abroaderview.org/*
+*://*.teachfind.com/*
+*://*.anxiousminds.co.uk/*
+*://*.herospace.com/*
+*://*.ponychar.com/*
+*://*.creditfixsolutions.com.au/*
+*://*.jesusleadershiptraining.com/*
+*://*.meaningfulspirits.com/*
+*://*.jesusanswers.org/*
+*://*.daysoftheyear.com/*
