@@ -1,5 +1,5 @@
 # uSloplist
-Anti-AI and anti-SEO filter list and ruleset for [uBlacklist](https://github.com/iorate/ublacklist) and [uBlock Origin](https://github.com/gorhill/uBlock).
+Anti- AI/SEO filter list and ruleset for [uBlacklist](https://github.com/iorate/ublacklist) and [uBlock Origin](https://github.com/gorhill/uBlock).
 
 ## Purpose
 Since the rise of digital advertising, internet began to get polluted with low-quality, mass-produced content farms. Articles stopped being written for people, but rather for search engines. The content farms' goals are not to provide straightforward answers, but to track the viewers, waste their time and show them ads. 
