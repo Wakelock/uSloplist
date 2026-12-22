@@ -69,7 +69,7 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 > - Overpraise and shill AI without ever criticizing it, and encourage over-relying on it.
 
 2. Does uSloplist block political content?
-> *Mostly not*. Political sites are less likely to be blocked, in order to prevent censorship and bias. The only such websites intended to be blocked must be obscure, baseless and almost if not completely AI-generated, whose images show up on search results.
+> *Mostly not*. Political sites are less likely to be blocked, in order to prevent censorship and bias. The only such websites intended to be blocked must be obscure, baseless and almost if not completely AI-generated, whose images show up on search results. Temporarily disabling filters when searching for sensitive topics is recommended.
 3. Which are most likely false positives?
 > We try our best to avoid false positives. The most likely false positives would be from photos, which overuse: Focus blur; Oilify; Sharpen, or other filters, and art, which we deem: "soulless"; "disproportionate", or "excessively smooth and colorful" (e.g., [Corporate Memphis](https://en.wikipedia.org/wiki/Corporate_Memphis)), or from music, which we deem "unnatural" due to "overuse of audio trimming and [AutoTune](https://en.wikipedia.org/wiki/Autotune)".
 4. Which characteristics of a website could contribute to blocking?
