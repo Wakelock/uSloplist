@@ -8,9 +8,9 @@ The goal of the uSloplist project is to provide a politically-neutral blacklist 
 
 ### Examples of content farms
 - Affiliate link spam - biased media that contains a lot of referral links
-- Elsagate - inappropriate media that is made to appeal to children
-- Fake memoir - false media that contains disinformation about its author(s)
-- SEO spam - bloated media with unnecessary words in order to satisfy to algorithms
+- Elsagate - inappropriate media that is made for children
+- Fake memoir - misleading media with disinformation about its author(s)
+- SEO/Spamdexing - bloated media with unnecessary words in order to satisfy to algorithms
 
 
 ## Features
