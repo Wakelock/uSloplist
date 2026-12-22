@@ -43,7 +43,7 @@ homepage: https://github.com/Wakelock/uSloplist
 /bilibili\.tv\/.*video\/(4800799524920320|4801177479420928|4800615335991808|4800250062707712|4800433035024896|4800664549071360|4801072725236736|4801197319527424|4801203788192768|4800996663368704|4801191625235456|4801170876013056|4800862110882304|4801090927860736|4801191138957824|4789525213873152)/
 
 # Facebook
-/facebook\.com\/(jaganath\.jagan\.77920|pixowebdesign|LogoAi)/
+/facebook\.com\/(jaganath\.jagan\.77920|pixowebdesign|LogoAi|artsbyai)/
 /facebook\.com\/groups\/(846670215925041|aibusinessdevelopmen|cursedaiofficial|piece2euros|795524902323495|1500973233827126|2810269802663440|366863238003058|2997173810502806|2092379054981988)/
 
 # Google
@@ -1108,10 +1108,7 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.neuronad.com/*
 *://*.resocraft.com/*
 *://*.zyncai.com/*
-*://*.knowyourmeme.com/memes/ai-manga-filter-tiktok
-*://*.dailydot.com/ai-slop-videos-of-cheating-fruit-are-taking-over-tiktok
 *://*.filmstories.co.uk/*
-*://*.knowyourmeme.com/editorials/guides/what-is-the-ai-baby-holding-laugh-meme-the-viral-niche-baby-tiktok-meme-of-a-swaggy-infant-covering-its-mouth-explained
 *://*.kolsprite.com/*
 *://*.sendapp.live/*
 *://*.bookafy.com/*
@@ -2704,3 +2701,36 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.orphicsolution.com/*
 *://*.docommunication.io/*
 *://*.gulfamali.com/*
+*://*.sonicgame.io/*
+*://*.prtimes.jp/*
+*://*.huaban.com/*
+*://*.hartauditorium.org/*
+*://*.ruliweb.com/*
+*://*.tuber-review.com/*
+*://*.keizu.org/*
+*://*.bikkura-ai.com/*
+*://*.muhou.net/*
+*://*.ki-bild-erstellen.de/*
+*://*.avclabs.de/*
+*://*.aiimagegenerator.de/*
+*://*.onlinemarketing-mastermind.de/*
+*://*.vergleich.org/*
+*://*.seo-tech.de/*
+*://*.robert-leitinger.com/*
+*://*.welt.de/*
+*://*.vidwud.com/*
+*://*.cross-race-albstadt.de/*
+*://*.it-daily.net/*
+*://*.martinstage.de/*
+*://*.gusto-jetzt-geniesse-ich.de/*
+*://*.kibizhub.de/*
+*://*.designerinaction.de/*
+*://*.kopfundstift.de/*
+*://*.world-behind.de/*
+*://*.ki-im-alltag.de/*
+*://*.memuplay.com/*
+*://*.flipboard.com/*
+*://*.mind-force.de/*
+*://*.feuerwehr-delmenhorst-ortsfeuerwehr-sued.de/*
+*://*.dps-corner.de/*
+*://*.the-missing.de/*
