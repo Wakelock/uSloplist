@@ -8,6 +8,7 @@ The goal of the uSloplist project is to filter out the AI-generated media and se
 
 ### Examples of content farms
 - Affiliate link spam - biased media that contains a lot of referral links
+- Elsagate - inappropriate media that is made in order to appeal to children
 - Fake memoir - false media that contains disinformation about its author(s)
 - SEO spam - bloated media with unnecessary words in order to satisfy to algorithms
 
