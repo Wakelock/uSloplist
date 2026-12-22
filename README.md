@@ -68,7 +68,7 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 
 ## Q&A
 
-1. Which websites does it block?
+#### 1. Which websites does it block?
 > Sites which:
 > - Host a lot of AI slop, especially from companies who invest in AI (e.g., Adobe).
 > - - Credible or popular websites are whitelisted, but specific parts of them could be filtered if they contain too much slop and little to no educational value.
@@ -77,11 +77,11 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 > - Make tutorials on AI and [SEO](https://en.wikipedia.org/wiki/Search_engine_optimization) (which encourage [spam](https://en.wikipedia.org/wiki/Spamdexing) to be prioritized over straight-to-the-point articles).
 > - Overpraise and shill AI without ever criticizing it, and encourage over-relying on it.
 
-2. Does uSloplist block political content?
+#### 2. Does uSloplist block political content?
 > *Mostly not*. Political sites are less likely to be blocked, in order to prevent censorship and bias. The only such websites intended to be blocked must be obscure, baseless and almost if not completely AI-generated, whose images show up on search results. Temporarily disabling filters when searching for sensitive topics is recommended.
-3. Which are most likely false positives?
+#### 3. Which are most likely false positives?
 > We try our best to avoid false positives. The most likely false positives would be from photos, which overuse: Focus blur; Oilify; Sharpen, or other filters, and art, which we deem: "soulless"; "disproportionate", or "excessively smooth and colorful" (e.g., [Corporate Memphis](https://en.wikipedia.org/wiki/Corporate_Memphis)), or from music, which we deem "unnatural" due to "overuse of audio trimming and [AutoTune](https://en.wikipedia.org/wiki/Autotune)".
-4. Which characteristics of a website could contribute to blocking?
+#### 4. Which characteristics of a website could contribute to blocking?
 > Although the characteristics are not enough when standalone, they could help us decide whether to block a website or not. Included are characteristics such as:
 > - required account creation and JavaScript;
 > - pestering users to disable AdBlockers;
@@ -90,7 +90,7 @@ https://raw.githubusercontent.com/Wakelock/uSloplist/refs/heads/main/uBlock.txt
 > - blocking VPNs/Tor/proxies; etc.
 >
 > If we're still unsure whether to block a website or not, we could just partially blacklist it (e.g., from non-web categories).
-5. How to whitelist a blocked site?
+#### 5. How to whitelist a blocked site?
 > 1. Visit a search results page, click the uBlacklist logo at the top right corner.
 > 2. Mouseover at the blocked website (which should be highlighted), and then click the uBlacklist logo which just appeared.
 > 3. A menu should pop up, then click "Unblock".
