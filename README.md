@@ -4,11 +4,11 @@ Anti- AI/SEO filter list and ruleset for [uBlacklist](https://github.com/iorate/
 ## Purpose
 Since the rise of digital advertising, internet began to get polluted with low-quality, mass-produced content farms. Articles stopped being written for people, but rather for search engines. The content farms' goals are not to provide straightforward answers, but to track the viewers, waste their time and show them ads. 
 
-The goal of the uSloplist project is to filter out the AI-generated media and search engine optimized websites, and highlight straightforward, privacy-friendly and AI-free websites, which are usually buried under algorithms.
+The goal of the uSloplist project is to provide a politically-neutral blacklist to filter out the AI-generated media and search engine optimized websites, and highlight straightforward, privacy-friendly and AI-free websites, which are usually buried under algorithms.
 
 ### Examples of content farms
 - Affiliate link spam - biased media that contains a lot of referral links
-- Elsagate - inappropriate media that is made in order to appeal to children
+- Elsagate - inappropriate media that is made to appeal to children
 - Fake memoir - false media that contains disinformation about its author(s)
 - SEO spam - bloated media with unnecessary words in order to satisfy to algorithms
 
