@@ -7,8 +7,8 @@ Since the rise of digital advertising, internet began to get polluted with low-q
 The goal of the uSloplist project is to filter out the AI-generated media and search engine optimized websites, and highlight straightforward, privacy-friendly and AI-free websites, which are usually buried under algorithms.
 
 ### Examples of content farms
-- Affiliate link spam - low-quality media that contains a lot of referral links
-- Fake memoir - biased media that contains disinformation about its author
+- Affiliate link spam - biased media that contains a lot of referral links
+- Fake memoir - false media that contains disinformation about its author
 - SEO spam - bloated media with unnecessary words in order to satisfy to algorithms
 
 
