@@ -1,5 +1,5 @@
 ---
-name: Blacklist
+name: Blacklist website(s)
 about: Propose website(s) to be blacklisted.
 title: "[BLACKLIST] "
 labels: ''

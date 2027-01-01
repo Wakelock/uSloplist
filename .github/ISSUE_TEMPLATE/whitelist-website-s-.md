@@ -1,5 +1,5 @@
 ---
-name: Whitelist
+name: Whitelist website(s)
 about: Propose website(s) to be whitelisted.
 title: "[WHITELIST] "
 labels: ''
