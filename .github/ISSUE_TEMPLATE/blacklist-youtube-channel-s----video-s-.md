@@ -7,7 +7,7 @@ assignees: Wakelock
 
 ---
 
-## YouTube channel URLs
+## YouTube channels
 <!-- Paste the channel URL(s)/ID(s) in between the backticks. -->
 ```
 
