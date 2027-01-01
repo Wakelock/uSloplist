@@ -2753,7 +2753,6 @@ homepage: https://github.com/Wakelock/uSloplist
 *://*.aijunioridol.com/*
 *://*.media.io/*
 *://*.gamer.com.tw/*
-*://*.pinterest.com/*
 *://*.aieasypic.com/*
 *://*.nightcafe.studio/*
 *://*.aiartshop.com/*
