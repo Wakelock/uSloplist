@@ -61,3 +61,4 @@ Websites
 *://*.chatgpt.com/*
 *://*.openai.com/*
 *://*.grok.com/*
+*://*.deepseek.com/*
